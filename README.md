@@ -6,7 +6,7 @@
 
 ## 🧑‍💻 About Me
 
-I build small AI tools, 3D things you can open in a browser, and lately furniture. Most start from a problem I ran into myself: typing in two languages, keeping an eye on a usage limit, fitting furniture into a real room. I like the gap where a general model falls short and a full product would be overkill.
+I build small AI tools, 3D things you can open in a browser, and lately furniture. Most start from a problem I ran into myself: typing in two languages, or fitting furniture into a real room. I like the gap where a general model falls short and a full product would be overkill.
 
 Before that I spent three years as an architect, trained at **Columbia GSAPP**: public buildings, urban renewal, competitions. It taught me to care about how a thing actually gets made, not only how it looks on paper. That is why Cove Home starts from parts you can actually buy.
 
@@ -27,12 +27,6 @@ A log cabin in a northern forest you can walk into, in the browser. Day/night, s
 
 **[Paws Up to No Good](https://github.com/FxrcRed/paws-up-to-no-good)** · [Xiaohongshu demo →](https://www.xiaohongshu.com/discovery/item/6b0114a9000000002b006f82?source=webshare&xhsshare=pc_web&xsec_token=YBiRvzGYTkvC9auin5_qwPBqU1ULslkO9RsdQYe-O-XPk=&xsec_source=pc_share)
 Raise your hands and the cat raises its paws. Swipe to clear a foggy window, catch a bug, or pull petals from a flower. All eight games also work with touch.
-
-**[Claude Usage Rings](https://github.com/FxrcRed/claude-usage-rings)**
-Live 5-hour and weekly usage rings above the prompt in the Claude desktop app, plus an optional Windows tray icon.
-
-**[That's a wrap](https://github.com/FxrcRed/claude-thats-a-wrap)**
-Say "wrap up" and Claude Code finishes the job end to end: commit, check, sync docs, push, deploy, verify.
 
 ---
 
