@@ -6,18 +6,15 @@
 
 ## 🧑‍💻 About Me
 
-I build small AI tools, 3D things you can open in a browser, and lately furniture. Most start from a problem I ran into myself: typing in two languages, or fitting furniture into a real room. I like the gap where a general model falls short and a full product would be overkill.
+I build small AI tools and 3D things you can open in a browser. Most start from a problem I ran into myself, like typing in two languages. I like the gap where a general model falls short and a full product would be overkill.
 
-Before that I spent three years as an architect, trained at **Columbia GSAPP**: public buildings, urban renewal, competitions. It taught me to care about how a thing actually gets made, not only how it looks on paper. That is why Cove Home starts from parts you can actually buy.
+Before that I spent three years as an architect, trained at **Columbia GSAPP**: public buildings, urban renewal, competitions. It taught me to care about how a thing actually gets made, not only how it looks on paper.
 
-Currently exploring: **AI-native design workflows · Web 3D · Furniture from standard parts**
+Currently exploring: **AI-native design workflows · Web 3D**
 
 ---
 
 ## 🛠️ Projects
-
-**[Cove Home](https://cove-home.pages.dev/)** · [fold it →](https://cove-home.pages.dev/lamp/)
-Furniture built from off-the-shelf steel rods and clamps. First piece: a floor lamp that folds from 157 cm tall to 10 cm thin; drag the 3D model to fold it. Also on the site: 落间, an AI shoe-rack designer.
 
 **[Quill](https://github.com/FxrcRed/quill)**
 Offline voice typing for Windows: speak messy English or Chinese, get clean text at your cursor. Learns the names you use. Whisper + Qwen3 via Ollama, fully local.
@@ -25,7 +22,7 @@ Offline voice typing for Windows: speak messy English or Chinese, get clean text
 **[The Surveyor's Cabin](https://github.com/FxrcRed/surveyors-cabin)** · [walk in →](https://fxrcred.github.io/surveyors-cabin/)
 A log cabin in a northern forest you can walk into, in the browser. Day/night, seven weathers, three.js, no build step.
 
-**[Paws Up to No Good](https://github.com/FxrcRed/paws-up-to-no-good)** · [Xiaohongshu demo →](https://www.xiaohongshu.com/discovery/item/6b0114a9000000002b006f82?source=webshare&xhsshare=pc_web&xsec_token=YBiRvzGYTkvC9auin5_qwPBqU1ULslkO9RsdQYe-O-XPk=&xsec_source=pc_share)
+**[Paws Up to No Good](https://github.com/FxrcRed/paws-up-to-no-good)**
 Raise your hands and the cat raises its paws. Swipe to clear a foggy window, catch a bug, or pull petals from a flower. All eight games also work with touch.
 
 ---
